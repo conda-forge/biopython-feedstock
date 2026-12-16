@@ -1,6 +1,6 @@
 {% set name = "biopython" %}
-{% set version = "1.88" %}
-{% set sha256 = "9aaa31c0bda4d059f7b2ee00bfdb5cbb73ade3057aa4b737a7cc0187091d071a" %}
+{% set version = "1.89" %}
+{% set sha256 = "d1cbe2136e14cab678ae89d4765893dd155a0250dc3bb0b42dda5a3214182820" %}
 
 package:
   name: {{ name|lower }}
@@ -12,7 +12,7 @@ source:
   sha256: {{ sha256 }}
 
 build:
-  number: 3
+  number: 0
   script: {{ PYTHON }} -m pip install . --no-deps --ignore-installed --no-cache-dir -vvv
   skip: true  # [py<39]
 
